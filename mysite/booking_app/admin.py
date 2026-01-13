@@ -1,6 +1,6 @@
 from django.contrib import admin
 from .models import *
-from modeltranslation.admin import TranslationAdmin,TranslationInlineModelAdmin
+from modeltranslation.admin import TranslationAdmin
 
 class HotelImageInline(admin.TabularInline):
     model = HotelImage
